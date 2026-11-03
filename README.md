@@ -18,6 +18,8 @@ cache. Achieve **3-9x speedup** than Flash-Decoding-v2.
 
 
 ## News
+
+* [2026.11] 🔥 [BitDecoding-FP4](https://github.com/OpenBitSys/BitDecoding-FP4) is out: accurate, fast FP4 decoding through algorithm-system co-design.
 * [2025.11] 🔥 BitDecoding has been accepted to HPCA 2026! 
 
 ## Benchmark
@@ -27,7 +29,7 @@ cache. Achieve **3-9x speedup** than Flash-Decoding-v2.
 
 ## Installation
 ```
-git clone --recursive https://github.com/DD-DuDa/BitDecoding.git
+git clone --recursive https://github.com/OpenBitSys/BitDecoding.git
 conda create -n bitdecode python=3.10
 conda activate bitdecode
 pip install -r requirements.txt
@@ -72,7 +74,7 @@ output = fwd_kvcache_int(q, k_pack, k_params, v_pack, v_params, None,
 ## Examples
 
 - **Benchmark notebook**: See [benchmark/bench_single_decode.ipynb](benchmark/bench_single_decode.ipynb)
-- **End-to-end inference**: See [e2e branch](https://github.com/DD-DuDa/BitDecoding/tree/e2e)
+- **End-to-end inference**: See [main-legacy branch](https://github.com/OpenBitSys/BitDecoding/tree/main-legacy)
 - **(Optional) LibTorch C++ build**:
     ```bash
     cd BitDecoding/csrc/bit_decode
